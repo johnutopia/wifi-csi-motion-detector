@@ -1,0 +1,39 @@
+# ==========================
+# Build / IDE artifacts
+# ==========================
+.pio/
+.vscode/
+build/
+sdkconfig
+sdkconfig.old
+sdkconfig.esp32
+
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+
+# ==========================
+# Logs
+# ==========================
+logs/
+
+# ==========================
+# OS files
+# ==========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================
+# Editor swap / backup files
+# ==========================
+*.swp
+*.swo
+*~
